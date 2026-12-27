@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White Noise Generator — Free Online with Sleep Timer | SleepLoop</title>
+<meta name="description" content="Play free white noise in your browser with a 15–90 minute sleep timer and volume control. No app, no download, nothing stored. Also plays pink and brown noise.">
+<link rel="canonical" href="https://sephirothbaptiste12-hub.github.io/sleeploop/white-noise-generator/">
+<meta property="og:title" content="White Noise Generator — Free Online with Sleep Timer | SleepLoop">
+<meta property="og:description" content="Play free white noise in your browser with a 15–90 minute sleep timer and volume control. No app, no download, nothing stored. Also plays pink and brown noise.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sephirothbaptiste12-hub.github.io/sleeploop/white-noise-generator/">
+<meta property="og:site_name" content="SleepLoop">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#070b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23070b1b%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffd166%27%3EZz%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-26a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "White Noise Generator", "description": "Play free white noise in your browser with a 15–90 minute sleep timer and volume control. No app, no download, nothing stored. Also plays pink and brown noise.", "url": "https://sephirothbaptiste12-hub.github.io/sleeploop/white-noise-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sephirothbaptiste12-hub.github.io/sleeploop/"}, {"@type": "ListItem", "position": 2, "name": "White Noise Generator", "item": "https://sephirothbaptiste12-hub.github.io/sleeploop/white-noise-generator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is white noise free on this site?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The generator is free, runs entirely in your browser, and needs no account or download."}}, {"@type": "Question", "name": "Does white noise work for babies?", "acceptedAnswer": {"@type": "Answer", "text": "White noise is often used to settle babies, but keep the volume low (about 50 decibels, roughly the level of a quiet shower) and place the device well away from the cot. Ask your paediatrician if you are unsure."}}, {"@type": "Question", "name": "Can white noise damage hearing?", "acceptedAnswer": {"@type": "Answer", "text": "At a comfortable volume it is fine. As a rule, keep it below 70 decibels and stop using it if you notice ringing or discomfort. Never use headphones at high volume."}}, {"@type": "Question", "name": "Why does the sound stop on its own?", "acceptedAnswer": {"@type": "Answer", "text": "You picked a timer. Select “No timer” if you want it to keep playing until you press Stop."}}]}</script>
+<script defer src="../assets/app.js?v=2026-12-26a"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../"><span class="brand-mark">Zz</span> SleepLoop</a>
+    <nav aria-label="Main"><a href="../sleep-calculator/">Sleep calculator</a><a href="../caffeine-half-life-calculator/">Caffeine</a><a href="../nap-calculator/">Naps</a><a href="../white-noise-generator/">Noise generator</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="crumbs"><a href="../">Home</a> / <span>White Noise Generator</span></p>
+
+<h1>White Noise Generator</h1>
+<div class="answer"><p>Press play for <strong>free white noise</strong> with a built-in sleep timer. It runs in your browser with no app and no download. Switch the Sound menu to pink or brown noise if you prefer a softer or deeper tone.</p></div>
+<p class="updated">Updated December 26, 2026 · Free · Runs in your browser · No app, no download</p>
+<div class="calc" data-tool="noise" id="calc">
+<h2>Play noise now</h2>
+<div class="noise-panel">
+  <div class="noise-row">
+    <div class="field"><label for="c-preset">Sound</label><select id="c-preset"><option value="white" selected>White noise</option><option value="pink">Pink noise</option><option value="brown">Brown noise</option></select></div>
+    <div class="field"><label for="c-timer">Timer</label><select id="c-timer">
+      <option value="15">15 minutes</option><option value="30" selected>30 minutes</option>
+      <option value="60">60 minutes</option><option value="90">90 minutes</option>
+      <option value="0">No timer (plays until stopped)</option></select></div>
+    <div class="field"><label for="c-volume">Volume</label><input id="c-volume" type="range" min="0" max="1" step="0.05" value="0.5"></div>
+  </div>
+  <div class="noise-row">
+    <button class="btn amber" type="button" id="noise-toggle">Play</button>
+    <p class="noise-state"><span class="noise-dot"></span><span data-out="noiseStatus"></span></p>
+  </div>
+</div>
+<p class="small muted">Runs entirely in your browser with the Web Audio API. Nothing is downloaded, nothing is stored, and sound only starts when you press play. Turn your device volume down before you start, especially with headphones.</p>
+</div>
+
+<h2>What white noise sounds like</h2>
+<p>White noise contains every audible frequency at equal strength — the flat, “shhh” hiss of a fan or an untuned radio. Because it is loudest at higher frequencies, some people find it bright or sharp for a whole night; lower the volume until it sits just under the sounds you want to hide.</p>
+<h2>Why people sleep with it</h2>
+<p>White noise does not slow your brain waves; its main job is to <strong>mask</strong> sounds that would otherwise wake you — traffic, neighbours, a door closing. A steady sound can make the room feel calmer and less startling. Keep the volume low and the speaker away from your head, and do not use it to drown out a noise that is damaging your hearing.</p>
+<h2>White vs pink vs brown noise</h2>
+<p><a href="../pink-noise-generator/">Pink noise</a> gives less energy to high frequencies and sounds more like steady rain; <a href="../brown-noise-generator/">brown noise</a> drops them further and sounds like a deep rumble. Try each for a few nights — the best is simply the one that feels comfortable to fall asleep to. The <a href="../brown-noise-vs-white-noise/">brown noise vs white noise</a> guide compares them in more detail.</p>
+<h2>Sleep timer</h2>
+<p>Choose 15, 30, 60 or 90 minutes in the Timer menu. The noise stops by itself so you do not need to keep the screen on or leave it playing until morning.</p>
+<details class="faq"><summary>Is white noise free on this site?</summary><p>Yes. The generator is free, runs entirely in your browser, and needs no account or download.</p></details>
+<details class="faq"><summary>Does white noise work for babies?</summary><p>White noise is often used to settle babies, but keep the volume low (about 50 decibels, roughly the level of a quiet shower) and place the device well away from the cot. Ask your paediatrician if you are unsure.</p></details>
+<details class="faq"><summary>Can white noise damage hearing?</summary><p>At a comfortable volume it is fine. As a rule, keep it below 70 decibels and stop using it if you notice ringing or discomfort. Never use headphones at high volume.</p></details>
+<details class="faq"><summary>Why does the sound stop on its own?</summary><p>You picked a timer. Select “No timer” if you want it to keep playing until you press Stop.</p></details>
+
+<h2>Next</h2>
+<div class="grid grid-3">
+<a class="tool-card" href="../brown-noise-generator/"><strong>Brown noise generator</strong><span>Deep rumble for masking sound.</span></a>
+<a class="tool-card" href="../pink-noise-generator/"><strong>Pink noise generator</strong><span>A soft, rain-like steady sound.</span></a>
+<a class="tool-card" href="../rain-sounds-for-sleep/"><strong>Rain sounds for sleep</strong><span>Long rain loops to listen to tonight.</span></a>
+</div>
+
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>SleepLoop</h4>
+        <p>Free sleep calculators and a browser noise generator. No account, no email, nothing stored — the tools run entirely in your browser.</p>
+      </div>
+      <div><h4>Calculators</h4><ul>
+<li><a href="../sleep-calculator/">Sleep cycle calculator</a></li>
+<li><a href="../what-time-should-i-go-to-bed/">What time should I go to bed?</a></li>
+<li><a href="../what-time-should-i-wake-up/">What time should I wake up?</a></li>
+<li><a href="../how-much-sleep-do-i-need/">How much sleep do I need?</a></li>
+<li><a href="../sleep-debt-calculator/">Sleep debt calculator</a></li>
+<li><a href="../caffeine-half-life-calculator/">Caffeine half-life calculator</a></li>
+<li><a href="../nap-calculator/">Nap calculator</a></li>
+<li><a href="../hours-of-sleep-calculator/">Hours of sleep calculator</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="../how-sleep-cycles-work/">How sleep cycles work</a></li>
+<li><a href="../caffeine-and-sleep/">Caffeine and sleep</a></li>
+<li><a href="../brown-noise-vs-white-noise/">Brown vs white noise</a></li>
+<li><a href="../how-to-fall-asleep-faster/">How to fall asleep faster</a></li>
+<li><a href="../sleep-hygiene-checklist/">Sleep hygiene checklist</a></li>
+<li><a href="../why-you-wake-up-tired/">Why you wake up tired</a></li>
+<li><a href="../rain-sounds-for-sleep/">Rain sounds for sleep</a></li>
+<li><a href="../guides/">All guides</a></li>
+</ul></div>
+<div><h4>Noise &amp; site</h4><ul>
+<li><a href="../white-noise-generator/">White noise generator</a></li>
+<li><a href="../brown-noise-generator/">Brown noise generator</a></li>
+<li><a href="../pink-noise-generator/">Pink noise generator</a></li>
+<li><a href="../how-we-make-money/">How we make money</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../about/">About</a></li>
+</ul></div>
+
+    </div>
+    <div class="foot-legal">
+      <p><strong>General information only — not medical advice.</strong> Sleep cycles, sleep needs and caffeine half-life vary from person to person. If sleep problems affect your days, talk to a doctor.</p>
+      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

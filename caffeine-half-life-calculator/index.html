@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caffeine Half-Life Calculator — Caffeine at Bedtime | SleepLoop</title>
+<meta name="description" content="Free caffeine half-life calculator: enter mg, the time you had it and your bedtime to estimate how much caffeine is still in your system when you go to sleep.">
+<link rel="canonical" href="https://sephirothbaptiste12-hub.github.io/sleeploop/caffeine-half-life-calculator/">
+<meta property="og:title" content="Caffeine Half-Life Calculator — Caffeine at Bedtime | SleepLoop">
+<meta property="og:description" content="Free caffeine half-life calculator: enter mg, the time you had it and your bedtime to estimate how much caffeine is still in your system when you go to sleep.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sephirothbaptiste12-hub.github.io/sleeploop/caffeine-half-life-calculator/">
+<meta property="og:site_name" content="SleepLoop">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#070b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23070b1b%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffd166%27%3EZz%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-26a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Caffeine Half-Life Calculator", "description": "Estimate how much caffeine remains at bedtime.", "url": "https://sephirothbaptiste12-hub.github.io/sleeploop/caffeine-half-life-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sephirothbaptiste12-hub.github.io/sleeploop/"}, {"@type": "ListItem", "position": 2, "name": "Caffeine half-life calculator", "item": "https://sephirothbaptiste12-hub.github.io/sleeploop/caffeine-half-life-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does caffeine stay in your body?", "acceptedAnswer": {"@type": "Answer", "text": "Caffeine's half-life in healthy adults averages about five hours — meaning half of it is gone after five hours. It ranges from about 1.5 to 9 hours or more depending on genes, smoking, pregnancy and some medicines."}}, {"@type": "Question", "name": "How much caffeine is in a cup of coffee?", "acceptedAnswer": {"@type": "Answer", "text": "An 8 oz cup of brewed coffee has roughly 95 mg, according to FDA and Mayo Clinic figures. Espresso is about 64 mg per ounce and energy drinks around 80 mg per 8 oz."}}, {"@type": "Question", "name": "How long before bed should I stop drinking coffee?", "acceptedAnswer": {"@type": "Answer", "text": "A common rule of thumb is to have your last coffee about 8–10 hours before bed. The calculator above shows how much of a dose is likely to remain at your bedtime."}}, {"@type": "Question", "name": "How much caffeine is too much?", "acceptedAnswer": {"@type": "Answer", "text": "The FDA cites 400 mg a day — about four 8 oz cups of brewed coffee — as an amount not generally linked with negative effects for healthy adults. Pregnant people are usually advised to stay under 200 mg a day. Ask your doctor about your own limit."}}]}</script>
+<script defer src="../assets/app.js?v=2026-12-26a"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../"><span class="brand-mark">Zz</span> SleepLoop</a>
+    <nav aria-label="Main"><a href="../sleep-calculator/">Sleep calculator</a><a href="../caffeine-half-life-calculator/">Caffeine</a><a href="../nap-calculator/">Naps</a><a href="../white-noise-generator/">Noise generator</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="crumbs"><a href="../">Home</a> / <span>Caffeine half-life calculator</span></p>
+
+<h1>Caffeine Half-Life Calculator: What&rsquo;s Left at Bedtime?</h1>
+<div class="answer"><p>Caffeine has a half-life of about <strong>5 hours</strong>. A coffee at 2 PM (95 mg) leaves roughly <strong>29 mg</strong> — about a third — in your body at 10:30 PM. Enter your own dose and times below.</p></div>
+<p class="updated">Updated December 26, 2026 · Free · Runs in your browser</p>
+<form class="calc" data-tool="caffeine" id="calc" novalidate>
+<h2>Caffeine half-life calculator</h2>
+<div class="calc-fields two">
+  <div class="field"><label for="c-mg">Caffeine (mg)</label><input id="c-mg" type="number" inputmode="numeric" min="0" max="2000" step="5" value="95"><div class="hint">8 oz brewed coffee is about 95 mg.</div></div>
+  <div class="field"><label for="c-half">Half-life</label><select id="c-half"><option value="3">About 3 hours (smokers)</option><option value="5" selected>About 5 hours (typical)</option><option value="7">About 7 hours (slower metabolism)</option><option value="9">About 9 hours (pregnancy, some medications)</option></select></div>
+  <div class="field"><label for="c-drink">Time you had it</label><input id="c-drink" type="time" value="14:00"></div>
+  <div class="field"><label for="c-bed">Bedtime</label><input id="c-bed" type="time" value="22:30"></div>
+</div>
+<div class="results">
+  <div class="results-grid">
+    <div class="stat"><span class="label">Hours until bedtime</span><span class="value" data-out="hours">&mdash;</span></div>
+    <div class="stat hero"><span class="label">Caffeine left at bedtime</span><span class="value" data-out="mg">&mdash;</span></div>
+    <div class="stat"><span class="label">Share of the dose left</span><span class="value" data-out="pct">&mdash;</span></div>
+  </div>
+</div>
+</form>
+
+<h2>Caffeine in common drinks</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Drink or food</th><th class="num">Typical caffeine</th></tr></thead>
+<tbody>
+<tr><td>Brewed coffee (8 oz)</td><td class="num">≈ 95 mg</td></tr>
+<tr><td>Espresso (1 oz)</td><td class="num">≈ 64 mg</td></tr>
+<tr><td>Instant coffee (8 oz)</td><td class="num">≈ 62 mg</td></tr>
+<tr><td>Energy drink (8 oz)</td><td class="num">≈ 80 mg</td></tr>
+<tr><td>Black tea (8 oz)</td><td class="num">≈ 47 mg</td></tr>
+<tr><td>Green tea (8 oz)</td><td class="num">≈ 28 mg</td></tr>
+<tr><td>Cola (12 oz)</td><td class="num">≈ 33 mg</td></tr>
+<tr><td>Dark chocolate (1 oz)</td><td class="num">≈ 22 mg</td></tr>
+<tr><td>Decaf coffee (8 oz)</td><td class="num">≈ 2 mg</td></tr>
+</tbody></table></div>
+
+<p class="small muted">Approximate values based on FDA and Mayo Clinic figures; actual amounts vary by brand, brew strength and serving size. Check product labels for exact numbers.</p>
+<h2>How to use the result</h2>
+<p>A little caffeine at bedtime does not affect everyone the same way. Some people fall asleep fine after an evening coffee and others lie awake. If you struggle to fall asleep, try moving your last caffeinated drink earlier by two hours for a week and see whether it makes a difference. Remember that tea, cola, energy drinks and chocolate all count.</p>
+<p>The half-life is the time for half of a dose to be cleared. Smokers clear caffeine faster, and pregnancy or certain medicines slow it down — the dropdown lists typical values. Read more in <a href="../caffeine-and-sleep/">caffeine and sleep</a>.</p>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>How long does caffeine stay in your body?</summary><p>Caffeine&#x27;s half-life in healthy adults averages about five hours — meaning half of it is gone after five hours. It ranges from about 1.5 to 9 hours or more depending on genes, smoking, pregnancy and some medicines.</p></details>
+<details class="faq"><summary>How much caffeine is in a cup of coffee?</summary><p>An 8 oz cup of brewed coffee has roughly 95 mg, according to FDA and Mayo Clinic figures. Espresso is about 64 mg per ounce and energy drinks around 80 mg per 8 oz.</p></details>
+<details class="faq"><summary>How long before bed should I stop drinking coffee?</summary><p>A common rule of thumb is to have your last coffee about 8–10 hours before bed. The calculator above shows how much of a dose is likely to remain at your bedtime.</p></details>
+<details class="faq"><summary>How much caffeine is too much?</summary><p>The FDA cites 400 mg a day — about four 8 oz cups of brewed coffee — as an amount not generally linked with negative effects for healthy adults. Pregnant people are usually advised to stay under 200 mg a day. Ask your doctor about your own limit.</p></details>
+
+<h2>Next</h2>
+<div class="grid grid-3">
+<a class="tool-card" href="../caffeine-and-sleep/"><strong>Caffeine and sleep</strong><span>How late is too late for coffee?</span></a>
+<a class="tool-card" href="../sleep-calculator/"><strong>Sleep cycle calculator</strong><span>Find your best bedtime.</span></a>
+<a class="tool-card" href="../how-to-fall-asleep-faster/"><strong>How to fall asleep faster</strong><span>What actually helps at night.</span></a>
+</div>
+
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>SleepLoop</h4>
+        <p>Free sleep calculators and a browser noise generator. No account, no email, nothing stored — the tools run entirely in your browser.</p>
+      </div>
+      <div><h4>Calculators</h4><ul>
+<li><a href="../sleep-calculator/">Sleep cycle calculator</a></li>
+<li><a href="../what-time-should-i-go-to-bed/">What time should I go to bed?</a></li>
+<li><a href="../what-time-should-i-wake-up/">What time should I wake up?</a></li>
+<li><a href="../how-much-sleep-do-i-need/">How much sleep do I need?</a></li>
+<li><a href="../sleep-debt-calculator/">Sleep debt calculator</a></li>
+<li><a href="../caffeine-half-life-calculator/">Caffeine half-life calculator</a></li>
+<li><a href="../nap-calculator/">Nap calculator</a></li>
+<li><a href="../hours-of-sleep-calculator/">Hours of sleep calculator</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="../how-sleep-cycles-work/">How sleep cycles work</a></li>
+<li><a href="../caffeine-and-sleep/">Caffeine and sleep</a></li>
+<li><a href="../brown-noise-vs-white-noise/">Brown vs white noise</a></li>
+<li><a href="../how-to-fall-asleep-faster/">How to fall asleep faster</a></li>
+<li><a href="../sleep-hygiene-checklist/">Sleep hygiene checklist</a></li>
+<li><a href="../why-you-wake-up-tired/">Why you wake up tired</a></li>
+<li><a href="../rain-sounds-for-sleep/">Rain sounds for sleep</a></li>
+<li><a href="../guides/">All guides</a></li>
+</ul></div>
+<div><h4>Noise &amp; site</h4><ul>
+<li><a href="../white-noise-generator/">White noise generator</a></li>
+<li><a href="../brown-noise-generator/">Brown noise generator</a></li>
+<li><a href="../pink-noise-generator/">Pink noise generator</a></li>
+<li><a href="../how-we-make-money/">How we make money</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../about/">About</a></li>
+</ul></div>
+
+    </div>
+    <div class="foot-legal">
+      <p><strong>General information only — not medical advice.</strong> Sleep cycles, sleep needs and caffeine half-life vary from person to person. If sleep problems affect your days, talk to a doctor.</p>
+      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
