@@ -100,9 +100,24 @@
     </div>
     <div class="foot-legal">
       <p><strong>General information only — not medical advice.</strong> Sleep cycles, sleep needs and caffeine half-life vary from person to person. If sleep problems affect your days, talk to a doctor.</p>
-      <p>Last updated December 26, 2026. <a href="how-we-make-money/">How this site makes money</a> · <a href="privacy/">Privacy</a> · <a href="about/">About</a></p>
+      <p class="foot-views" id="visit-line" hidden>Visits so far: <strong id="visit-count-n"></strong></p>
+<p>Last updated December 26, 2026. <a href="how-we-make-money/">How this site makes money</a> · <a href="privacy/">Privacy</a> · <a href="about/">About</a></p>
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var k='sleeploop-visits', ns='sephirothbaptiste12-hub';
+  if(!window.fetch||location.protocol==='file:'||navigator.webdriver)return;
+  var line=document.getElementById('visit-line'), out=document.getElementById('visit-count-n');
+  if(!line||!out)return;
+  var counted=false;
+  try{counted=sessionStorage.getItem('vc-'+k)==='1'; if(!counted)sessionStorage.setItem('vc-'+k,'1');}catch(e){}
+  fetch('https://abacus.jasoncameron.dev/'+(counted?'get/':'hit/')+ns+'/'+k,{mode:'cors',cache:'no-store'})
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(j){if(j&&typeof j.value==='number'){out.textContent=j.value.toLocaleString('en-US');line.hidden=false;}})
+    .catch(function(){});
+})();
+</script>
 </body>
 </html>

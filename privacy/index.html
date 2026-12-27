@@ -44,8 +44,8 @@
 <p>SleepLoop may show advertising to cover its costs. If advertising is enabled, ad partners — such as Google AdSense — may use cookies or similar technologies to show and measure ads, and may collect data such as your IP address, device information and approximate location. Where required by law (for example in the European Economic Area, the UK and Switzerland), a consent prompt will appear before advertising cookies are set, and you can refuse. You can also control personalised advertising through your Google Ads Settings or your browser's cookie controls.</p>
 <h2>Affiliate links</h2>
 <p>Some pages may include affiliate links to products or services. If you buy through them, the seller may record the referral and we may earn a commission. The price you pay is not affected. Affiliate links are always labelled with a disclosure next to them, and they never change what our tools or guides recommend.</p>
-<h2>No third-party analytics or tracking pixels</h2>
-<p>SleepLoop does not load analytics scripts, social media pixels or fingerprinting tools.</p>
+<h2>Anonymous visit counter — no analytics or tracking pixels</h2>
+<p>SleepLoop loads no analytics scripts, social media pixels or fingerprinting tools. The only thing it counts is visits: the footer shows a public visit total kept by Abacus (abacus.jasoncameron.dev), a free counter service. The first page you open in a browser tab sends one request to Abacus to add 1 to the count; later pages in the same tab only read it. No calculator input is sent, no cookies are set, and the count is aggregate only — no profiles, no cross-site tracking. The request is skipped for local files and automated browsers, and if your browser or a content blocker stops it the counter is simply not shown. Like any web request, Abacus can see your IP address and browser type.</p>
 <h2>Children</h2>
 <p>The site is intended for a general audience and is not directed at children under 13.</p>
 <h2>Changes</h2>
@@ -93,9 +93,24 @@
     </div>
     <div class="foot-legal">
       <p><strong>General information only — not medical advice.</strong> Sleep cycles, sleep needs and caffeine half-life vary from person to person. If sleep problems affect your days, talk to a doctor.</p>
-      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+      <p class="foot-views" id="visit-line" hidden>Visits so far: <strong id="visit-count-n"></strong></p>
+<p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var k='sleeploop-visits', ns='sephirothbaptiste12-hub';
+  if(!window.fetch||location.protocol==='file:'||navigator.webdriver)return;
+  var line=document.getElementById('visit-line'), out=document.getElementById('visit-count-n');
+  if(!line||!out)return;
+  var counted=false;
+  try{counted=sessionStorage.getItem('vc-'+k)==='1'; if(!counted)sessionStorage.setItem('vc-'+k,'1');}catch(e){}
+  fetch('https://abacus.jasoncameron.dev/'+(counted?'get/':'hit/')+ns+'/'+k,{mode:'cors',cache:'no-store'})
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(j){if(j&&typeof j.value==='number'){out.textContent=j.value.toLocaleString('en-US');line.hidden=false;}})
+    .catch(function(){});
+})();
+</script>
 </body>
 </html>
